@@ -1,8 +1,7 @@
-# coffee
+# 请我喝杯咖啡
 
-This repository hosts the support page for ideagit.
+这里是 ideagit 的赞助页面。
 
-If ideagit helps your daily Git workflow, you can support development here:
+如果 ideagit 帮你节省了 Git 操作时间，欢迎请我喝杯咖啡，支持我继续码代码。
 
-[Support ideagit](./docs/sponsor.md)
-
+[去赞助页面](./docs/sponsor.md)
